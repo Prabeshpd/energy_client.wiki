@@ -15,4 +15,4 @@
 
 ## Overall System Diagram
 
-    ![System Architecture](https://github.com/Prabeshpd/energy_client/assets/39412015/e6dd98fa-1fde-4bf3-b7cd-db5a803570a8)
+![System Architecture](https://github.com/Prabeshpd/energy_client/assets/39412015/01d486d6-0d15-4ab1-8f6b-62a5651c2d72)
