@@ -23,3 +23,4 @@ The main dashboard page and the profile page are considered client components. S
   - Consumption Overview
 
 ## Diagram
+![Next-Component-Diagram](https://github.com/Prabeshpd/energy_client/assets/39412015/d455570c-96e6-4b66-8bd1-e0c9cafc8f02)
