@@ -12,6 +12,7 @@
     8. Cypress
     9. Firebase listeners
     10. TimeScale DB
+    11. Axios
 
 ## Overall System Diagram
 
