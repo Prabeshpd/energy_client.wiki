@@ -19,4 +19,3 @@ For now there is no rollback but it can be easily achieved with following steps.
 ## Environment variables
 
 For environment variables all the required variables are placed in `.env.example` file
-
