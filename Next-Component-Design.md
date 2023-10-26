@@ -23,6 +23,8 @@ The main dashboard page and the profile page are considered client components. S
   - Consumption Overview
 
 ## Diagram
+![Next-Component-Diagram](https://github.com/Prabeshpd/energy_client/assets/39412015/64824280-3254-4fb9-8576-2ae696566dd9)
+
 
 ## State Management
 
@@ -49,3 +51,4 @@ For state management redux toolkit is used.
 - Map TopoJSON Data: It is directly requested from the component of map.
 
 ## Diagram
+![Data-Flow](https://github.com/Prabeshpd/energy_client/assets/39412015/1cc56506-7ebe-4726-98bc-b6a46c3b0809)
